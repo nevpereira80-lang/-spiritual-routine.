@@ -15,7 +15,7 @@ export default {
       "watchtower": "",
       "mwbUrl": "https://www.jw.org/en/library/jw-meeting-workbook/november-december-2026-mwb/Life-and-Ministry-Meeting-Schedule-for-November-30-December-6-2026/",
       "watchtowerUrl": "",
-      "fetchedAt": "2026-12-05T22:25:30.219Z"
+      "fetchedAt": "2026-12-06T22:25:25.745Z"
     }
   ],
   "es": [
@@ -34,7 +34,7 @@ export default {
       "watchtower": "",
       "mwbUrl": "https://www.jw.org/es/biblioteca/guia-actividades-reunion-testigos-jehova/noviembre-diciembre-2026-mwb/Vida-y-Ministerio-Cristianos-30-de-noviembre-a-6-de-diciembre-de-2026/",
       "watchtowerUrl": "",
-      "fetchedAt": "2026-12-05T22:25:30.286Z"
+      "fetchedAt": "2026-12-06T22:25:25.961Z"
     }
   ]
 };
